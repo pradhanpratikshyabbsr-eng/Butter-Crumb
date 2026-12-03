@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta
+            name="description"
+            content="Butter and Crumb: a fictional neighbourhood bakery website for a student project. Explore sample bakes and a demo inquiry form."
+        />
+        <title>The sample menu | Butter &amp; Crumb</title>
+        <link rel="stylesheet" href="styles.css" />
+        <script src="script.js" defer></script>
+    </head>
+    <body>
+        <a class="skip" href="#main">Skip to content</a>
+        <div class="demo">
+            Student concept website · Fictional bakery · No real orders
+        </div>
+        <header class="header wrap">
+            <a class="brand" href="index.html">Butter &amp; Crumb</a>
+            <nav aria-label="Main navigation">
+                <a href="index.html">Home</a><a href="about.html">About</a
+                ><a href="menu.html" aria-current="page">Menu</a
+                ><a href="contact.html" class="btn">Contact</a>
+            </nav>
+        </header>
+        <main id="main">
+            <section class="page-title wrap">
+                <p class="eyebrow">Choose your kind of comfort</p>
+                <h1>From the oven<br />to your favourites.</h1>
+                <p>
+                    Explore our proposed range. All products and prices are
+                    illustrative; availability and ingredients would be
+                    confirmed with the owner.
+                </p>
+            </section>
+            <section class="section compact wrap" aria-label="Bakery menu">
+                <div class="filters" aria-label="Filter products">
+                    <button
+                        class="filter"
+                        data-filter="all"
+                        aria-pressed="true"
+                    >
+                        All bakes</button
+                    ><button
+                        class="filter"
+                        data-filter="breads"
+                        aria-pressed="false"
+                    >
+                        Breads</button
+                    ><button
+                        class="filter"
+                        data-filter="pastries"
+                        aria-pressed="false"
+                    >
+                        Pastries</button
+                    ><button
+                        class="filter"
+                        data-filter="cakes"
+                        aria-pressed="false"
+                    >
+                        Cakes</button
+                    ><button
+                        class="filter"
+                        data-filter="cookies"
+                        aria-pressed="false"
+                    >
+                        Cookies
+                    </button>
+                </div>
+                <p id="result-count" class="label" aria-live="polite">
+                    Showing 6 sample bakes
+                </p>
+                <div class="grid" id="product-grid">
+                    <article class="product" data-category="pastries">
+                        <img
+                            src="assets/croissant.svg"
+                            alt="Illustration of butter croissant"
+                            width="700"
+                            height="600"
+                            loading="lazy"
+                        />
+                        <h3>Butter croissant</h3>
+                        <p>
+                            Flaky layers, a golden crust, and a soft buttery
+                            centre.
+                        </p>
+                        <span class="price">₹85</span>
+                        <span class="label">/ Per piece</span>
+                    </article>
+                    <article class="product" data-category="cakes">
+                        <img
+                            src="assets/cake.svg"
+                            alt="Illustration of chocolate celebration cake"
+                            width="700"
+                            height="600"
+                            loading="lazy"
+                        />
+                        <h3>Chocolate celebration cake</h3>
+                        <p>Chocolate sponge with a rich cocoa frosting.</p>
+                        <span class="price">₹650</span>
+                        <span class="label">/ Starting price · 500 g</span>
+                    </article>
+                    <article class="product" data-category="breads">
+                        <img
+                            src="assets/bread.svg"
+                            alt="Illustration of country loaf"
+                            width="700"
+                            height="600"
+                            loading="lazy"
+                        />
+                        <h3>Country loaf</h3>
+                        <p>
+                            A simple, hearty loaf for toast, sandwiches, and
+                            sharing.
+                        </p>
+                        <span class="price">₹120</span>
+                        <span class="label">/ Per loaf</span>
+                    </article>
+                    <article class="product" data-category="cookies">
+                        <img
+                            src="assets/cookie.svg"
+                            alt="Illustration of chocolate chip cookies"
+                            width="700"
+                            height="600"
+                            loading="lazy"
+                        />
+                        <h3>Chocolate chip cookies</h3>
+                        <p>
+                            Golden edges, soft centres, and chocolate in every
+                            bite.
+                        </p>
+                        <span class="price">₹90</span>
+                        <span class="label">/ Pack of 3</span>
+                    </article>
+                    <article class="product" data-category="pastries">
+                        <img
+                            src="assets/croissant.svg"
+                            alt="Illustration of weekend pastry box"
+                            width="700"
+                            height="600"
+                            loading="lazy"
+                        />
+                        <h3>Weekend pastry box</h3>
+                        <p>
+                            A little assortment for slow mornings and friendly
+                            catch-ups.
+                        </p>
+                        <span class="price">₹320</span>
+                        <span class="label">/ Box of 4</span>
+                    </article>
+                    <article class="product" data-category="cakes">
+                        <img
+                            src="assets/cake.svg"
+                            alt="Illustration of classic tea cake"
+                            width="700"
+                            height="600"
+                            loading="lazy"
+                        />
+                        <h3>Classic tea cake</h3>
+                        <p>
+                            An unfussy, buttery bake to enjoy with your
+                            afternoon tea.
+                        </p>
+                        <span class="price">₹220</span>
+                        <span class="label">/ Per loaf cake</span>
+                    </article>
+                </div>
+            </section>
+            <section class="cta">
+                <h2>A cake with a little more you.</h2>
+                <p>
+                    Use the demo inquiry form to describe a flavour, occasion,
+                    or idea. Final designs and prices would need owner
+                    confirmation.
+                </p>
+                <a class="btn" href="contact.html?interest=Celebration+cake"
+                    >Prepare a cake inquiry</a
+                >
+            </section>
+        </main>
+        <footer class="footer wrap">
+            <div>
+                <a class="brand" href="index.html">Butter &amp; Crumb</a>
+                <p>A neighbourhood bakery concept in Bhubaneswar.</p>
+                <p>
+                    Student project by Pratikshya Pradhan · Illustrative
+                    content.
+                </p>
+            </div>
+            <nav aria-label="Footer navigation">
+                <a href="about.html">Our story</a
+                ><a href="menu.html">Sample menu</a
+                ><a href="contact.html">Get in touch</a>
+            </nav>
+        </footer>
+    </body>
+</html>

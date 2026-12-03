@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta
+            name="description"
+            content="Butter and Crumb: a fictional neighbourhood bakery website for a student project. Explore sample bakes and a demo inquiry form."
+        />
+        <title>Say hello | Butter &amp; Crumb</title>
+        <link rel="stylesheet" href="styles.css" />
+        <script src="script.js" defer></script>
+    </head>
+    <body>
+        <a class="skip" href="#main">Skip to content</a>
+        <div class="demo">
+            Student concept website · Fictional bakery · No real orders
+        </div>
+        <header class="header wrap">
+            <a class="brand" href="index.html">Butter &amp; Crumb</a>
+            <nav aria-label="Main navigation">
+                <a href="index.html">Home</a><a href="about.html">About</a
+                ><a href="menu.html">Menu</a
+                ><a href="contact.html" aria-current="page" class="btn"
+                    >Contact</a
+                >
+            </nav>
+        </header>
+        <main id="main">
+            <section class="page-title wrap">
+                <p class="eyebrow">For treats and celebrations</p>
+                <h1>Let's talk<br />something sweet.</h1>
+                <p>
+                    Try the inquiry experience below. This demonstration
+                    prepares a preview on your screen; nothing is sent to a
+                    bakery.
+                </p>
+            </section>
+            <div class="contact-layout wrap">
+                <aside class="contact-details">
+                    <h3>Proposed location</h3>
+                    <p>Bhubaneswar, Odisha</p>
+                    <p class="muted">
+                        Exact address to be supplied by the owner.
+                    </p>
+                    <h3>Proposed opening hours</h3>
+                    <p>Monday - Sunday<br />9:00 AM - 8:00 PM</p>
+                    <p class="muted">
+                        Sample hours only, subject to confirmation.
+                    </p>
+                    <h3>Phone and email</h3>
+                    <p>To be added after owner approval.</p>
+                    <h3>Before a real launch</h3>
+                    <p>
+                        Confirm contact details, prices, product photographs,
+                        ingredients, and owner permission.
+                    </p>
+                </aside>
+                <div>
+                    <h2>Make an inquiry</h2>
+                    <p class="form-note">
+                        Demo only. Use sample details. Entries stay on this page
+                        and are not stored or transmitted.
+                    </p>
+                    <form id="inquiry-form">
+                        <div>
+                            <label for="name">Name *</label
+                            ><input
+                                id="name"
+                                name="name"
+                                autocomplete="name"
+                                required
+                                maxlength="80"
+                                placeholder="Your name"
+                            />
+                        </div>
+                        <div>
+                            <label for="email">Email *</label
+                            ><input
+                                id="email"
+                                name="email"
+                                type="email"
+                                autocomplete="email"
+                                required
+                                maxlength="120"
+                                placeholder="you@example.com"
+                            />
+                        </div>
+                        <div>
+                            <label for="interest">I'm interested in *</label
+                            ><select id="interest" name="interest" required>
+                                <option value="">Choose an option</option>
+                                <option>Celebration cake</option>
+                                <option>Pastry box</option>
+                                <option>Breads and cookies</option>
+                                <option>General inquiry</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="date">Preferred date (optional)</label
+                            ><input id="date" name="date" type="date" />
+                        </div>
+                        <div class="full">
+                            <label for="message">Tell us a little more *</label
+                            ><textarea
+                                id="message"
+                                name="message"
+                                required
+                                maxlength="1500"
+                                placeholder="Occasion, quantity, flavour ideas, or a question..."
+                            ></textarea>
+                        </div>
+                        <div class="full">
+                            <button class="btn" type="submit">
+                                Preview demo inquiry
+                            </button>
+                        </div>
+                    </form>
+                    <div
+                        id="inquiry-status"
+                        class="status"
+                        role="status"
+                        hidden
+                    >
+                        <h3>Your demo inquiry preview</h3>
+                        <p id="preview-text"></p>
+                        <p>
+                            <strong>Nothing has been sent.</strong> A real
+                            contact service must be connected before launch.
+                        </p>
+                        <button
+                            type="button"
+                            class="btn secondary"
+                            id="edit-inquiry"
+                        >
+                            Edit inquiry
+                        </button>
+                    </div>
+                    <noscript
+                        ><p class="note">
+                            The inquiry preview needs JavaScript. This demo does
+                            not send messages.
+                        </p></noscript
+                    >
+                </div>
+            </div>
+        </main>
+        <footer class="footer wrap">
+            <div>
+                <a class="brand" href="index.html">Butter &amp; Crumb</a>
+                <p>A neighbourhood bakery concept in Bhubaneswar.</p>
+                <p>
+                    Student project by Pratikshya Pradhan · Illustrative
+                    content.
+                </p>
+            </div>
+            <nav aria-label="Footer navigation">
+                <a href="about.html">Our story</a
+                ><a href="menu.html">Sample menu</a
+                ><a href="contact.html">Get in touch</a>
+            </nav>
+        </footer>
+    </body>
+</html>
